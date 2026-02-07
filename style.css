@@ -1,0 +1,54 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #F9F9F7;
+  color: #0F3D2E;
+  line-height: 1.9;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 24px 40px;
+}
+
+.logo {
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+.lang button {
+  background: none;
+  border: 1px solid #0F3D2E;
+  margin-left: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 44px;
+  margin-top: 120px;
+}
+
+.subtitle {
+  max-width: 700px;
+  margin: 30px auto 0;
+  font-size: 18px;
+  color: #4A4A4A;
+}
+
+.manifesto {
+  max-width: 800px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+footer {
+  padding: 60px 20px;
+  font-size: 14px;
+  color: #4A4A4A;
+}

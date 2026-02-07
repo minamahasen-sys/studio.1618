@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>1.618 Studio — Architecture, Identity & Meaning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function switchLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+      document.getElementById('fa').style.display = lang === 'fa' ? 'block' : 'none';
+      document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+    }
+  </script>
+</head>
+<body onload="switchLang('en')">
+
+<header class="nav">
+  <div class="logo">1.618</div>
+  <div class="lang">
+    <button onclick="switchLang('en')">EN</button>
+    <button onclick="switchLang('fa')">FA</button>
+  </div>
+</header>
+
+<main>
+
+<section id="en">
+  <h1>Architecture, Identity & Meaning</h1>
+  <p class="subtitle">
+    1.618 Studio is an architectural and intellectual practice focused on
+    the relationship between identity, proportion, and meaning in space.
+  </p>
+
+  <section class="manifesto">
+    <h2>Manifesto</h2>
+    <p>
+      Architecture is not merely the production of form.
+      It is the manifestation of identity and meaning through space,
+      proportion, and cultural context.
+    </p>
+  </section>
+</section>
+
+<section id="fa">
+  <h1>معماری، هویت، معنا</h1>
+  <p class="subtitle">
+    ۱.۶۱۸ استودیو کنشی معمارانه و فکری است که
+    بر رابطه‌ی میان هویت، تناسب و معنا در فضا تمرکز دارد.
+  </p>
+
+  <section class="manifesto">
+    <h2>بیانیه</h2>
+    <p>
+      معماری صرفاً تولید فرم نیست؛
+      بلکه تجلی هویت و معنا از طریق فضا، تناسب
+      و بستر فرهنگی است.
+    </p>
+  </section>
+</section>
+
+</main>
+
+<footer>
+  © 1.618 Studio — Architecture, Identity & Meaning<br>
+  by Hoviat Co.
+</footer>
+
+</body>
+</html>
